@@ -22,3 +22,6 @@ CLAUDE.md
 .DS_Store
 .idea/
 .vscode/
+
+# Visuels de démo générés par Playwright (npm run media)
+media/output/

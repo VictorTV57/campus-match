@@ -14,9 +14,15 @@
     "prisma:migrate": "npm run prisma:migrate --workspace back",
     "prisma:generate": "npm run prisma:generate --workspace back",
     "prisma:studio": "npm run prisma:studio --workspace back",
-    "sync": "npm run sync --workspace back"
+    "sync": "npm run sync --workspace back",
+    "media": "playwright test -c media/playwright.config.ts",
+    "media:photos": "playwright test -c media/playwright.config.ts --project=photos-mobile --project=photos-desktop",
+    "media:videos": "playwright test -c media/playwright.config.ts --project=video-mobile --project=video-desktop"
   },
   "engines": {
     "node": "^20.19.0 || >=22.12.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
   }
 }
