@@ -52,7 +52,7 @@ Prérequis : base synchronisée (`npm run prisma:migrate` puis `npm run sync`).
 | `photos.spec.ts` | Une scène par capture, numérotées dans l'ordre de présentation conseillé. |
 | `videos.spec.ts` | Démo complète (mobile + desktop) et boucle de swipe courte (pour GIF). Mise en scène : curseur visible, sous-titres, carton de fin. Textes dans `CAPTION_TEXT` et `END_CARD`. |
 
-## Sortie : `media/output/` (ignoré par git)
+## Sortie : `media/output/` (versionné, sauf `.runs/`)
 
 - `photos/<lang>-<nn>-<scène>-<mobile|desktop>.png`
 - `videos/demo-mobile-<lang>.webm`, `demo-desktop-<lang>.webm`, `swipe-loop-<lang>.webm`

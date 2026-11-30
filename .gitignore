@@ -23,5 +23,5 @@ CLAUDE.md
 .idea/
 .vscode/
 
-# Visuels de démo générés par Playwright (npm run media)
-media/output/
+# Artefacts bruts de Playwright (les visuels de media/output/ sont versionnés)
+media/output/.runs/
